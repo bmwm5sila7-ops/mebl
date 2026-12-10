@@ -1,0 +1,6 @@
+{
+  "name": "MONOFORM — Zamonaviy Monoxrom Mebellar",
+  "description": "Qora, oq va kulrang rangdagi zamonaviy mebellar do'koni. 360° interaktiv 3D ko'rish va Telegram kanalga tezkor buyurtma berish tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
